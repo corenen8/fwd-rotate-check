@@ -1,0 +1,1 @@
+Extracts changed port-forward logrotate configs from git diff on stdin, runs logrotate dry-run checks, and writes plain text results via an atomic temp file.
