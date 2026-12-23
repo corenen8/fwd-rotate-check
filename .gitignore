@@ -1,0 +1,6 @@
+# corenen8/fwd-rotate-check
+.env.*.local
+.direnv/
+.idea/
+.env
+data/
